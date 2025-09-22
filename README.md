@@ -1,6 +1,6 @@
 <div align="center">
   
-# Sufian Tonmoy
+# Sufian Tonmoy 
 ![Profile Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=250&section=header&text=Sufian%20Tonmoy&fontSize=50&fontAlignY=40&animation=fadeIn&desc=Full%20Stack%20Developer%20|%20Web%20Engineer%20|%20MERN%20Specialist&descAlignY=60&fontColor=ffffff)
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2986cc&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;TypeScript+Expert;React+%26+Next.js+Developer;MongoDB+%26+PostgreSQL;Problem+Solver;Continuous+Learner)](https://git.io/typing-svg)
